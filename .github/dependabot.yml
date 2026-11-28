@@ -7,3 +7,4 @@ updates:
       day: "saturday"
       time: "07:00"
       timezone: "Asia/Tokyo"
+    open-pull-requests-limit: 0 # 一時的に無効化
